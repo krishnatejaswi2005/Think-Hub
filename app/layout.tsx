@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import "easymde/dist/easymde.min.css";
 import { Toaster } from "@/components/ui/toaster";
+import { SanityLive } from "@/sanity/lib/live";
 
 const workSans = localFont({
 	src: [
@@ -37,11 +38,6 @@ const workSans = localFont({
 			style: "normal",
 		},
 		{
-			path: "./fonts/WorkSans-Black.ttf",
-			weight: "900",
-			style: "normal",
-		},
-		{
 			path: "./fonts/WorkSans-Thin.ttf",
 			weight: "200",
 			style: "normal",
@@ -70,6 +66,7 @@ export default function RootLayout({
 			<body className={workSans.variable}>
 				{children}
 				<Toaster />
+				<SanityLive />
 			</body>
 		</html>
 	);
